@@ -1,6 +1,6 @@
 function show_discount() {
     let price_of_budget = document.getElementById("budgetNumber").value;
-    let fixedDiscount = Number(price_of_budget * 2).toFixed(2);
+    let fixedDiscount = Number(price_of_budget * 0.2).toFixed(2);
 
     document.getElementById("brands_for_laptop").innerHTML = 
         `<h2>Recommended Brands:</h2>
@@ -28,3 +28,4 @@ function showStores(){
 
 
    
+
