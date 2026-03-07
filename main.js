@@ -1,6 +1,6 @@
 function show_discount() {
     let price_of_budget = document.getElementById("budgetNumber").value;
-    let fixedDiscount = Number(price_of_budget).toFixed(2);
+    let fixedDiscount = Number(price_of_budget * 2).toFixed(2);
 
     document.getElementById("brands_for_laptop").innerHTML = 
         `<h2>Recommended Brands:</h2>
@@ -24,6 +24,7 @@ function showStores(){
             <p>Pasay/Manila: SM Mall of Asia (2/f North Parking)</p>
             <p>Marikina City: SM Marikina</p>`;
 }
+
 
 
    
